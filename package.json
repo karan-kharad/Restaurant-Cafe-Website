@@ -1,0 +1,37 @@
+{
+    "name": "bella-vista-cafe-website",
+    "version": "1.0.0",
+    "description": "A modern, responsive website for Bella Vista Cafe - Authentic Italian Restaurant",
+    "main": "index.html",
+    "scripts": {
+        "start": "npx live-server --port=3000 --open=/index.html",
+        "dev": "npx live-server --port=3000 --open=/index.html --watch=.",
+        "build": "echo 'No build process required for static website'",
+        "serve": "npx http-server -p 8080 -o"
+    },
+    "keywords": [
+        "restaurant",
+        "cafe",
+        "italian",
+        "website",
+        "responsive",
+        "modern",
+        "html",
+        "css",
+        "javascript"
+    ],
+    "author": "Bella Vista Cafe",
+    "license": "MIT",
+    "devDependencies": {
+        "live-server": "^1.2.2",
+        "http-server": "^14.1.1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/bellavista/cafe-website.git"
+    },
+    "homepage": "https://bellavista-cafe.com",
+    "engines": {
+        "node": ">=14.0.0"
+    }
+}

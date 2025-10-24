@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bella Vista Cafe - Authentic Italian Restaurant</title>
+    <link rel="stylesheet" href="styles.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Bella Vista</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#menu" class="nav-link">Menu</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Welcome to Bella Vista</h1>
+            <p class="hero-subtitle">Authentic Italian Cuisine in the Heart of the City</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">View Menu</a>
+                <a href="#contact" class="btn btn-secondary">Reserve Table</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="hero-overlay"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Our Story</h2>
+                    <p>For over 20 years, Bella Vista has been serving authentic Italian cuisine with a modern twist.
+                        Our family recipes have been passed down through generations, bringing you the true taste of
+                        Italy.</p>
+                    <p>We source the finest ingredients locally and import specialty items directly from Italy to ensure
+                        every dish meets our high standards of quality and authenticity.</p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <i class="fas fa-award"></i>
+                            <h3>Award Winning</h3>
+                            <p>Recognized for excellence in Italian cuisine</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-leaf"></i>
+                            <h3>Fresh Ingredients</h3>
+                            <p>Locally sourced and imported from Italy</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-heart"></i>
+                            <h3>Family Owned</h3>
+                            <p>Three generations of culinary tradition</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <h2 class="section-title">Our Menu</h2>
+            <div class="menu-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="appetizers">Appetizers</button>
+                <button class="filter-btn" data-filter="pasta">Pasta</button>
+                <button class="filter-btn" data-filter="pizza">Pizza</button>
+                <button class="filter-btn" data-filter="desserts">Desserts</button>
+            </div>
+            <div class="menu-grid">
+                <!-- Appetizers -->
+                <div class="menu-item" data-category="appetizers">
+                    <div class="menu-item-content">
+                        <h3>Bruschetta Classica</h3>
+                        <p>Fresh tomatoes, basil, garlic on toasted bread</p>
+                        <span class="price">$12</span>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="appetizers">
+                    <div class="menu-item-content">
+                        <h3>Antipasto Misto</h3>
+                        <p>Selection of cured meats, cheeses, and olives</p>
+                        <span class="price">$18</span>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="appetizers">
+                    <div class="menu-item-content">
+                        <h3>Caprese Salad</h3>
+                        <p>Fresh mozzarella, tomatoes, basil, balsamic glaze</p>
+                        <span class="price">$14</span>
+                    </div>
+                </div>
+
+                <!-- Pasta -->
+                <div class="menu-item" data-category="pasta">
+                    <div class="menu-item-content">
+                        <h3>Spaghetti Carbonara</h3>
+                        <p>Classic Roman pasta with eggs, cheese, and pancetta</p>
+                        <span class="price">$22</span>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="pasta">
+                    <div class="menu-item-content">
+                        <h3>Penne Arrabbiata</h3>
+                        <p>Spicy tomato sauce with garlic and red peppers</p>
+                        <span class="price">$20</span>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="pasta">
+                    <div class="menu-item-content">
+                        <h3>Fettuccine Alfredo</h3>
+                        <p>Creamy parmesan sauce with fresh herbs</p>
+                        <span class="price">$24</span>
+                    </div>
+                </div>
+
+                <!-- Pizza -->
+                <div class="menu-item" data-category="pizza">
+                    <div class="menu-item-content">
+                        <h3>Margherita</h3>
+                        <p>San Marzano tomatoes, mozzarella, fresh basil</p>
+                        <span class="price">$18</span>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="pizza">
+                    <div class="menu-item-content">
+                        <h3>Quattro Stagioni</h3>
+                        <p>Artichokes, mushrooms, prosciutto, olives</p>
+                        <span class="price">$24</span>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="pizza">
+                    <div class="menu-item-content">
+                        <h3>Diavola</h3>
+                        <p>Spicy salami, mozzarella, chili peppers</p>
+                        <span class="price">$22</span>
+                    </div>
+                </div>
+
+                <!-- Desserts -->
+                <div class="menu-item" data-category="desserts">
+                    <div class="menu-item-content">
+                        <h3>Tiramisu</h3>
+                        <p>Classic Italian dessert with coffee and mascarpone</p>
+                        <span class="price">$8</span>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="desserts">
+                    <div class="menu-item-content">
+                        <h3>Panna Cotta</h3>
+                        <p>Vanilla custard with berry compote</p>
+                        <span class="price">$7</span>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="desserts">
+                    <div class="menu-item-content">
+                        <h3>Gelato</h3>
+                        <p>Three scoops of authentic Italian gelato</p>
+                        <span class="price">$9</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Address</h3>
+                            <p>123 Main Street<br>Downtown, NY 10001</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>Phone</h3>
+                            <p>(555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p>info@bellavista.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h3>Hours</h3>
+                            <p>Mon-Thu: 11am-10pm<br>Fri-Sat: 11am-11pm<br>Sun: 12pm-9pm</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Your Phone">
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Bella Vista</h3>
+                    <p>Authentic Italian cuisine in the heart of the city.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p>123 Main Street<br>Downtown, NY 10001</p>
+                    <p>(555) 123-4567</p>
+                    <p>info@bellavista.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Bella Vista Cafe. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
